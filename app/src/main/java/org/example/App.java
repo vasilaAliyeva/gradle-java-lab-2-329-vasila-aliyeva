@@ -5,10 +5,10 @@ package org.example;
 
 public class App {
     public String getGreeting() {
-        return "Gradle build and Git workflow successful.";
+        return "Updated message from Student B..";
     }
 
     public static void main(String[] args) {
-        System.out.println("Updated message from Student B.");
+        System.out.println(new App().getGreeting());
     }
 }
