@@ -1,0 +1,24 @@
+# Gradle build folders
+/build/
+/.gradle/
+
+# Compiled class files
+*.class
+
+# Java IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
